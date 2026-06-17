@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jean-Pierre Dupont - CV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .header-font {
+            font-family: 'Playfair Display', sans-serif;
+        }
+
+        .section-title {
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(to right, #3b82f6, #1e40af);
+        }
+
+        .experience-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .experience-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .skill-pill {
+            transition: all 0.2s ease;
+        }
+        
+        .skill-pill:hover {
+            transform: scale(1.05);
+            background-color: #1e40af;
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <div class="max-w-4xl mx-auto bg-white shadow-2xl min-h-screen">
+        <!-- Header -->
+        <header class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white py-12 px-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                <div>
+                    <h1 class="text-5xl font-bold header-font tracking-tight">JEAN-PIERRE DUPONT</h1>
+                    <p class="text-2xl mt-2 text-blue-200">IT Infrastructure &amp; DevOps Manager</p>
+                </div>
+                <div class="text-right text-sm space-y-2">
+                    <div class="flex items-center justify-end gap-2">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>12 rue des Lilas, 75020 Paris</span>
+                    </div>
+                    <div class="flex items-center justify-end gap-2">
+                        <i class="fas fa-phone"></i>
+                        <span>06 12 34 56 78</span>
+                    </div>
+                    <div class="flex items-center justify-end gap-2">
+                        <i class="fas fa-envelope"></i>
+                        <span>jeandupont.pro@gmail.com</span>
+                    </div>
+                    <div class="flex items-center justify-end gap-2">
+                        <i class="fas fa-car"></i>
+                        <span>Permis B – Véhiculé</span>
+                    </div>
+                    <a href="#" class="inline-flex items-center gap-2 text-blue-300 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 p-10">
+            <!-- Left Column -->
+            <div class="lg:col-span-1 space-y-10">
+                <!-- Profil Professionnel -->
+                <div>
+                    <h2 class="section-title text-2xl font-semibold text-gray-800 mb-6 flex items-center gap-3">
+                        <i class="fas fa-user-tie text-blue-600"></i>
+                        PROFIL PROFESSIONNEL
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed text-[15px]">
+                        Ingénieur Cloud &amp; DevOps fort de plus de 5 ans d'expérience dans l'administration, l'optimisation et la sécurisation d'architectures applicatives complexes. Expert dans l'orchestration de conteneurs (Kubernetes), la gestion d'infrastructures Cloud (AWS/Azure) et le déploiement de politiques de Cybersecurity Principles. 
+                        Leadership éprouvé en gestion de projets techniques et résolution d'incidents critiques, visant à garantir la haute disponibilité et la performance des infrastructures d'entreprise.
+                    </p>
+                </div>
+
+                <!-- Compétences Clés -->
+                <div>
+                    <h2 class="section-title text-2xl font-semibold text-gray-800 mb-6 flex items-center gap-3">
+                        <i class="fas fa-tools text-blue-600"></i>
+                        COMPÉTENCES CLÉS
+                    </h2>
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="font-medium text-gray-700 mb-3 border-b pb-1">IT Infrastructure &amp; Cloud</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="skill-pill text-xs bg-blue-100 text-blue-700 px-4 py-1.5 rounded-full">AWS (EC2, S3, Lambda)</span>
+                                <span class="skill-pill text-xs bg-blue-100 text-blue-700 px-4 py-1.5 rounded-full">Azure</span>
+                                <span class="skill-pill text-xs bg-blue-100 text-blue-700 px-4 py-1.5 rounded-full">Kubernetes (K3s/K8s)</span>
+                                <span class="skill-pill text-xs bg-blue-100 text-blue-700 px-4 py-1.5 rounded-full">Docker</span>
+                                <span class="skill-pill text-xs bg-blue-100 text-blue-700 px-4 py-1.5 rounded-full">Linux / Windows Server</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="font-medium text-gray-700 mb-3 border-b pb-1">Networking &amp; Cybersecurity</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="skill-pill text-xs bg-emerald-100 text-emerald-700 px-4 py-1.5 rounded-full">Firewalls &amp; VPN</span>
+                                <span class="skill-pill text-xs bg-emerald-100 text-emerald-700 px-4 py-1.5 rounded-full">OWASP</span>
+                                <span class="skill-pill text-xs bg-emerald-100 text-emerald-700 px-4 py-1.5 rounded-full">ISO 27001</span>
+                                <span class="skill-pill text-xs bg-emerald-100 text-emerald-700 px-4 py-1.5 rounded-full">2FA &amp; Chiffrement</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="font-medium text-gray-700 mb-3 border-b pb-1">DevOps &amp; Automation</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="skill-pill text-xs bg-amber-100 text-amber-700 px-4 py-1.5 rounded-full">CI/CD Pipelines</span>
+                                <span class="skill-pill text-xs bg-amber-100 text-amber-700 px-4 py-1.5 rounded-full">Jenkins / GitLab CI</span>
+                                <span class="skill-pill text-xs bg-amber-100 text-amber-700 px-4 py-1.5 rounded-full">Python &amp; Bash</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Langues & Soft Skills -->
+                <div>
+                    <h2 class="section-title text-2xl font-semibold text-gray-800 mb-6 flex items-center gap-3">
+                        <i class="fas fa-globe text-blue-600"></i>
+                        LANGUES &amp; SOFT SKILLS
+                    </h2>
+                    <div class="bg-gray-50 p-6 rounded-2xl">
+                        <div class="mb-6">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">Anglais</span>
+                                <span class="text-blue-600 text-sm font-medium">B2 - Professionnel</span>
+                            </div>
+                            <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                <div class="h-full w-[75%] bg-gradient-to-r from-blue-500 to-indigo-600"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check text-emerald-500 mt-0.5"></i>
+                                <div>
+                                    <p class="font-medium">Gestion du stress</p>
+                                    <p class="text-gray-500 text-xs">Deadlines critiques</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check text-emerald-500 mt-0.5"></i>
+                                <div>
+                                    <p class="font-medium">Adaptabilité</p>
+                                    <p class="text-gray-500 text-xs">Nouvelles technologies</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check text-emerald-500 mt-0.5"></i>
+                                <div>
+                                    <p class="font-medium">Esprit d'équipe</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check text-emerald-500 mt-0.5"></i>
+                                <div>
+                                    <p class="font-medium">Rigueur &amp; Organisation</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Centres d'intérêt -->
+                <div>
+                    <h2 class="section-title text-2xl font-semibold text-gray-800 mb-6 flex items-center gap-3">
+                        <i class="fas fa-heart text-blue-600"></i>
+                        CENTRES D'INTÉRÊT
+                    </h2>
+                    <div class="flex flex-wrap gap-3 text-sm">
+                        <span class="px-5 py-2 bg-gray-100 rounded-3xl">Veille technologique</span>
+                        <span class="px-5 py-2 bg-gray-100 rounded-3xl">Cybersécurité</span>
+                        <span class="px-5 py-2 bg-gray-100 rounded-3xl">Bricolage IoT</span>
+                        <span class="px-5 py-2 bg-gray-100 rounded-3xl">Football</span>
+                        <span class="px-5 py-2 bg-gray-100 rounded-3xl">Musculation</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column - Experiences & Formations -->
+            <div class="lg:col-span-2 space-y-12">
+                <!-- Expériences Professionnelles -->
+                <div>
+                    <h2 class="section-title text-3xl font-semibold text-gray-800 mb-8 flex items-center gap-3">
+                        <i class="fas fa-briefcase text-blue-600"></i>
+                        EXPÉRIENCES PROFESSIONNELLES
+                    </h2>
+                    
+                    <!-- Current Job -->
+                    <div class="experience-card bg-white border border-gray-100 rounded-3xl p-8 mb-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-semibold text-xl">Ingénieur Cloud, DevOps &amp; Sécurité</h3>
+                                <p class="text-blue-600 font-medium">Tech Solutions • Paris</p>
+                            </div>
+                            <div class="text-right text-sm text-gray-500">
+                                Janvier 2023 – Présent
+                            </div>
+                        </div>
+                        <ul class="space-y-3 text-[15px] text-gray-600 list-none">
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Conception et administration d'une infrastructure Kubernetes hautement disponible (99,95% uptime)
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Supervision de clusters PostgreSQL &amp; MongoDB (+500k requêtes/jour)
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Implémentation de mesures de sécurité avancées réduisant les vulnérabilités de 40%
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Réduction du MTTR de 50% grâce à une surveillance avancée
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Previous Job -->
+                    <div class="experience-card bg-white border border-gray-100 rounded-3xl p-8 mb-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-semibold text-xl">Ingénieur Systèmes &amp; Cloud</h3>
+                                <p class="text-blue-600 font-medium">Startup Innov8 • Lyon</p>
+                            </div>
+                            <div class="text-right text-sm text-gray-500">
+                                Septembre 2020 – Décembre 2022
+                            </div>
+                        </div>
+                        <ul class="space-y-3 text-[15px] text-gray-600 list-none">
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Gestion d'environnements AWS (EC2, S3, Lambda) avec optimisation des coûts de 20%
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Configuration de réseaux sécurisés VPN pour +150 terminaux
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Mise en place de pipelines CI/CD accélérant les déploiements de 35%
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Pilotage de sprints Agile (Scrum)
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Entrepreneuriat -->
+                    <div class="experience-card bg-white border border-gray-100 rounded-3xl p-8 mb-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-semibold text-xl">Dirigeant Technique / Fondateur</h3>
+                                <p class="text-blue-600 font-medium">Projet Personnel – IoT &amp; Plateformes</p>
+                            </div>
+                            <div class="text-right text-sm text-gray-500">
+                                2021 – 2023
+                            </div>
+                        </div>
+                        <ul class="space-y-3 text-[15px] text-gray-600 list-none">
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Direction technique d'une plateforme e-commerce connectée (+1 200 transactions)
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Mise en place d'une stratégie Disaster Recovery (RPO = 0)
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Stage -->
+                    <div class="experience-card bg-white border border-gray-100 rounded-3xl p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-semibold text-xl">Stage Ingénieur Systèmes &amp; Web</h3>
+                                <p class="text-blue-600 font-medium">Agence Digital Plus • Marseille</p>
+                            </div>
+                            <div class="text-right text-sm text-gray-500">
+                                Avril 2019 – Juillet 2019
+                            </div>
+                        </div>
+                        <ul class="space-y-3 text-[15px] text-gray-600 list-none">
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 font-bold mt-1.5">•</span>
+                                Déploiement d'architectures web et automatisation de tests (+15% de stabilité)
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Formations -->
+                <div>
+                    <h2 class="section-title text-3xl font-semibold text-gray-800 mb-8 flex items-center gap-3">
+                        <i class="fas fa-graduation-cap text-blue-600"></i>
+                        FORMATIONS
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-6">
+                            <div class="w-28 text-sm text-gray-500 flex-shrink-0">
+                                2020
+                            </div>
+                            <div>
+                                <p class="font-semibold">Master 2 Informatique</p>
+                                <p class="text-gray-600">Université de Paris Diderot — Mention Assez Bien</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="w-28 text-sm text-gray-500 flex-shrink-0">
+                                2018
+                            </div>
+                            <div>
+                                <p class="font-semibold">Licence Informatique</p>
+                                <p class="text-gray-600">Université Lyon 1</p>
+                            </div>
+                        </div>
+                        <div class="pt-4">
+                            <p class="font-medium text-gray-700">Certifications :</p>
+                            <p class="text-gray-600">Cybersécurité (OpenClassrooms) • Architecture Réseau et Systèmes Embarqués (Coursera)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white/70 py-6 px-10 text-center text-xs">
+            <p>Ce CV a été conçu pour mettre en valeur une expertise technique solide et un leadership opérationnel.</p>
+        </footer>
+    </div>
+</body>
+</html>
